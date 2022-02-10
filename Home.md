@@ -35,7 +35,7 @@
   共通部分
 //-->
 |musicTitle=(曲名),(アーティスト名),http://www.google.co.jp/|
-|difData=5,Normal,3.5$5,Hard,3.5|
+|difData=18p,Normal,3.5$18p,Hard,3.5|
 |setColor=#99ffff,#ffff33,#ffffff,#ff0066,#ff9966|
 |frzColor=#66ffff,#6666ff,#ffff66,#ffff66|
 |startFrame=0|
