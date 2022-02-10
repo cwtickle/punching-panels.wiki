@@ -116,3 +116,52 @@
   </body>
 </html>
 ```
+
+## エディター定義
+### Dancing☆Onigiri エディター(CW Edition 対応)
+- [こちらのページ](https://github.com/superkuppabros/danoni-editor/wiki/%E9%9D%9E%E6%A8%99%E6%BA%96%E3%82%AD%E3%83%BC%E3%81%AE%E3%82%A8%E3%83%87%E3%82%A3%E3%82%BF%E5%AE%9A%E7%BE%A9%E3%81%BE%E3%81%A8%E3%82%81#18pkeypunchingpanels)をご覧ください。
+
+### ダンおに譜面作成エディタ(ver3用)
+- 下記データを template_18p.txt として保存し、「template」フォルダーへ入れてください。
+```
+$key=18p
+$map=0,0,0,0,0,1,1,1,1,2,2,2,2,3,3,3,3,3
+$pos=24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24
+$txt=a1,a2,a3,a4,a5,b1,b2,b3,b4,c1,c2,c3,c4,d1,d2,d3,d4,d5
+
+$dosformat=
+function externalDosInit() {[E]
+[E]
+  g_externalDos = `[E]
+[E]
+[header][E]
+[E]
+[notestart]
+|aa[i]_data=[a00]|[E]
+|ab[i]_data=[a01]|[E]
+|ac[i]_data=[a02]|[E]
+|ad[i]_data=[a03]|[E]
+|ae[i]_data=[a04]|[E]
+|ba[i]_data=[a05]|[E]
+|bb[i]_data=[a06]|[E]
+|bc[i]_data=[a07]|[E]
+|bd[i]_data=[a08]|[E]
+|ca[i]_data=[a09]|[E]
+|cb[i]_data=[a10]|[E]
+|cc[i]_data=[a11]|[E]
+|cd[i]_data=[a12]|[E]
+|da[i]_data=[a13]|[E]
+|db[i]_data=[a14]|[E]
+|dc[i]_data=[a15]|[E]
+|dd[i]_data=[a16]|[E]
+|de[i]_data=[a17]|[E]
+
+|speed[i]_data=[speed]|[E]
+|boost[i]_data=[boost]|[E]
+[datatext][E]
+[noteend]
+
+[footer]
+  `;[E]
+}
+```
