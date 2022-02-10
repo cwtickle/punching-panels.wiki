@@ -108,7 +108,7 @@
 
     '>
     <!--// Punching◇Panels本体。widthの値は変更可能。650px以上推奨。 //-->
-    <div id="canvas-frame" style="width:500px;margin:auto;">
+    <div id="canvas-frame" style="width:650px;margin:auto;">
 	<p>ゲームを準備しています...</p>
 	<p>このメッセージがいつまでも消えない場合、<br>
 		Google ChromeやFirefox等、HTML5に対応したブラウザをご利用ください。</p>
