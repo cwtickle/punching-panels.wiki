@@ -7,7 +7,7 @@
 - 現状日本語キーボードに対応しています。
 
 ### 画面の見方・ショートカットキーなど
-- Dancing☆Onigiri (CW Edition) Wikiの下記のページをご覧ください。
+- [Dancing☆Onigiri (CW Edition) Wiki](https://github.com/cwtickle/danoniplus/wiki/)の下記のページをご覧ください。
   - [ゲーム画面の説明 / About Game System](https://github.com/cwtickle/danoniplus/wiki/AboutGameSystem)
   - [ゲーム内で使用できるショートカット / Shortcut](https://github.com/cwtickle/danoniplus/wiki/Shortcut)
 
