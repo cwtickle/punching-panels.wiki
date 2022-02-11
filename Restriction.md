@@ -13,9 +13,9 @@
 
 |エフェクトの種類|主な変数|使用可否|制限内容|
 |----|----|----|----|
-|速度変化(全体)|speed_data|:warning:|緩やかな個別速度変化に変わります。|
-|速度変化(個別)|boost_data|:x:|使用できません（無効化されます）。|
-|色変化|color_data<br>acolor_data|:x:|直接色を付けている箇所があるため、使用できません。|
-|歌詞表示|word_data|:warning:|下側は制限なく使用できます。上側は判定と被る可能性があります。|
-|背景・マスクモーション|back_data<br>mask_data|:heavy_check_mark:|特に制限なく使用できます。|
-|モーションデータ|arrowMotion_data|:x:|Punching◇Panelsで使用するため、使用できません。|
+|[速度変化(全体)](https://github.com/cwtickle/danoniplus/wiki/dos-e0001-speedData)|speed_data|:warning:|緩やかな個別速度変化に変わります。|
+|[速度変化(個別)](https://github.com/cwtickle/danoniplus/wiki/dos-e0001-speedData)|boost_data|:x:|使用できません（無効化されます）。|
+|[色変化](https://github.com/cwtickle/danoniplus/wiki/dos-e0002-colorData)|color_data<br>acolor_data|:x:|直接色を付けている箇所があるため、使用できません。|
+|[歌詞表示](https://github.com/cwtickle/danoniplus/wiki/dos-e0003-wordData)|word_data|:warning:|下側は制限なく使用できます。上側は判定と被る可能性があります。|
+|[背景・マスクモーション](https://github.com/cwtickle/danoniplus/wiki/dos-e0004-animationData)|back_data<br>mask_data|:heavy_check_mark:|特に制限なく使用できます。|
+|[矢印モーション](https://github.com/cwtickle/danoniplus/wiki/dos-e0005-motionData)|arrowMotion_data|:x:|Punching◇Panelsで使用するため、使用できません。|
