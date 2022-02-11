@@ -1,9 +1,20 @@
 # Punching◇Panels
 
+## プレイ方法 / How to Play
+- リズムに合わせて左右（一部上下）からやってくる"□"を、対応するステップゾーン上で押すリズムゲームです。
+- 対応キーは、上から1段目：「7 8 9 0 -」, 2段目：「U I O P」、3段目：「J K L +」, 4段目：「N M < > /」となっています。  
+- 現状日本語キーボードに対応しています。
+
+### 画面の見方・ショートカットキーなど
+- Dancing☆Onigiri (CW Edition) Wikiの下記のページをご覧ください。
+  - [ゲーム画面の説明 / About Game System](https://github.com/cwtickle/danoniplus/wiki/AboutGameSystem)
+  - [ゲーム内で使用できるショートカット / Shortcut](https://github.com/cwtickle/danoniplus/wiki/Shortcut)
+
 ## 譜面作成方法 / How to make
 - 基本的な作り方は Dancing☆Onigiri (CW Edition)の[譜面の作成概要](https://github.com/cwtickle/danoniplus/wiki/HowtoMake)に準拠します。
 - Punching◇Panelsでは、Dancing☆Onigiri (CW Edition)のカスタムキー定義を利用することで譜面を作成します。
 - 下記にページサンプルを載せます。横幅は**650px以上を推奨**します。
+- 各種初期設定については[譜面ヘッダー仕様](https://github.com/cwtickle/danoniplus/wiki/dos_header)をご覧ください。
 
 ```html
 <!DOCTYPE html>
