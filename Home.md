@@ -44,6 +44,7 @@
 <!--//
   Punching◇Panels 固有部分
 //-->
+|hashTag=#punpane|
 |customcss=pstyle.css|
 |customjs=danoni_custom.js,pstyle.js|
 |imgType=panels,svg,true,0|
