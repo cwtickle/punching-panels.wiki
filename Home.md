@@ -58,7 +58,7 @@
 //-->
 |hashTag=#punpane|
 |customcss=pstyle.css|
-|customjs=danoni_custom.js,pstyle.js|
+|customjs=pstyle.js|
 |imgType=panels,svg,true,0|
 |motionUse=false|
 |appearanceUse=false|
