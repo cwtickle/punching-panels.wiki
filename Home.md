@@ -6,6 +6,8 @@
 - 対応キーは、上から1段目：「7 8 9 0 -」, 2段目：「U I O P」、3段目：「J K L +」, 4段目：「N M < > /」です。  
 - 現状日本語キーボードに対応しています。
 
+<img src="https://user-images.githubusercontent.com/44026291/153409010-f35e90fc-bbc9-4d0e-ae6a-1d5cada27db4.png" width="60%">
+
 ### 画面の見方・ショートカットキーなど
 - [Dancing☆Onigiri (CW Edition) Wiki](https://github.com/cwtickle/danoniplus/wiki/)の下記のページをご覧ください。
   - [ゲーム画面の説明 / About Game System](https://github.com/cwtickle/danoniplus/wiki/AboutGameSystem)
