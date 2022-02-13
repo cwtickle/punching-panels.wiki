@@ -3,6 +3,9 @@
 GitHubアカウントを持っている方であれば、テンプレートリポジトリを使って個人用リポジトリを作成することで個人作品の管理をGitHubで行うことが可能です。
 
 ## 作成・設定方法
+- 最新の情報は下記GitHub Docsをご覧ください。  
+https://docs.github.com/en/repositories/creating-and-managing-repositories/creating-a-repository-from-a-template
+
 ### 1. [本リポジトリのページ](https://github.com/cwtickle/punching-panels)より「Use this template」を選択
 
 <img src="https://user-images.githubusercontent.com/44026291/153744217-9c0dab10-73cb-414e-ae84-992d7337eea3.png" width="80%">
