@@ -50,6 +50,6 @@ GitHubアカウントを持っている方であれば、テンプレートリ�
 |css|pstyle.css|⭐|Punching◇Panels用のカスタムCssとして追加|
 |skin|danoni_skin_\*.js<br>danoni_skin_\*.css|❌|デフォルトスキン以外は必須では無いため、削除|
 |-|CONTRIBUTORS.md|❌|生成後のリポジトリには無関係のため、削除|
-|-|LICENSE|🔃|Punching◇Panels用に作成年を変更|
+|-|LICENSE|🔃|Punching◇Panelsの作成年に変更|
 |-|readme.md|🔃|Punching◇Panels用に内容を書き換え|
 |-|SECURITY.md|❌|生成後のリポジトリには無関係のため、削除|
