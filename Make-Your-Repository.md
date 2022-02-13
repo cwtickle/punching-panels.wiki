@@ -29,7 +29,7 @@ GitHubアカウントを持っている方であれば、テンプレートリ�
 |readme.md|「Public」の場合、リポジトリ目的があやふやになるため、変更することを推奨します。|
 
 ## 参考) 本リポジトリの設定
-- 本リポジトリも、[Dancing☆Onigiri (CW Edition)](https://github.com/cwtickle/danoniplus)からの生成リポジトリです。  
+- 本リポジトリは、[Dancing☆Onigiri (CW Edition)](https://github.com/cwtickle/danoniplus)からの生成リポジトリです。  
 その際の設定内容を参考に掲載します。
 
 - ⭐ 追加 / 🔃 更新 / ❌ 削除
