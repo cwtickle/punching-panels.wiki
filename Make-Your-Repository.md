@@ -27,3 +27,29 @@ GitHubアカウントを持っている方であれば、テンプレートリ�
 |----|----|
 |LICENSE|リポジトリを再生成した場合、元リポジトリのものが継承されます。<br>クレジットも変わってくるはずなので、削除・更新推奨です。|
 |readme.md|「Public」の場合、リポジトリ目的があやふやになるため、変更することを推奨します。|
+
+### 参考) 本リポジトリの設定
+- 本リポジトリも、[Dancing☆Onigiri (CW Edition)](https://github.com/cwtickle/danoniplus)からの生成リポジトリです。  
+その際の設定内容を参考に掲載します。
+
+- ⭐ 追加 / 🔃 更新 / ❌ 削除
+
+|フォルダ名|ファイル名|変更|詳細|
+|----|----|----|----|
+|danoni|*|❌|関係のないフォルダのため、削除|
+|punpane|*|⭐|Punching◇Panels用のサンプルとして追加|
+|img|panels/*|⭐|Punching◇Panels用の画像一式を追加|
+|img|imgbase/*|❌|関係のないフォルダのため、削除|
+|img|classic/*|❌|関係のないフォルダのため、削除|
+|img|classic-thin/*|❌|関係のないフォルダのため、削除|
+|img|note/*|❌|関係のないフォルダのため、削除|
+|js|lib/danoni_legacy_function.js|❌|古い関数をあえて使うことは無いため、削除|
+|js|lib/danoni_localbinary.js|🔃|Punching◇Panels用のものに変更|
+|js|danoni_custom.js<br>danoni_custom2.js<br>danoni_blank.js<br>danoni_setting.js|❌|必須では無いため、削除|
+|js|pstyle.js|⭐|Punching◇Panels用のカスタムJsとして追加|
+|css|pstyle.css|⭐|Punching◇Panels用のカスタムCssとして追加|
+|skin|danoni_skin_*.js<br>danoni_skin_*.css|❌|デフォルトスキン以外は必須では無いため、削除|
+|-|CONTRIBUTORS.md|❌|生成後のリポジトリには無関係のため、削除|
+|-|LICENSE|🔃|Punching◇Panels用に作成年を変更|
+|-|readme.md|🔃|Punching◇Panels用に内容を書き換え|
+|-|SECURITY.md|❌|生成後のリポジトリには無関係のため、削除|
