@@ -61,10 +61,6 @@
 |hashTag=#punpane|
 |customcss=pstyle.css|
 |customjs=pstyle.js|
-|imgType=panels,svg,true,0|
-|motionUse=false|
-|appearanceUse=false|
-|arrowJdgY=-160|
 
 <!--//
   Punching◇Panels 譜面エリア
