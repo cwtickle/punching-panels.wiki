@@ -39,8 +39,11 @@
 |[ShakujiiPark](http://onigiri.icekirby.net/Panel_2022/P597_SkjP.html)|watson|STARTER, BASIC, ADVANCED, MASTER|
 
 ### ぷろろーぐ / Prologue's Works
-- [サイト](http://pw25.g2.xrea.com/index.html)
+- [サイト](http://pw25.g2.xrea.com/index.html) / [作品一覧](http://pw25.g2.xrea.com/punpane.html)
 
 |MusicName|Artist|Remarks|
 |----|----|----|
 |[Yamanote Disko Klub](http://pw25.g2.xrea.com/ydisko/)|Carpainter|Normal, Hard, Very Hard|
+|[ときめきセンチメンタル](http://pw25.g2.xrea.com/tkmk/)|Caro kissa|Normal, Hard, Very Hard|
+|[甘夏](http://pw25.g2.xrea.com/amn/)|TAM|Normal, Hard, Very Hard|
+
