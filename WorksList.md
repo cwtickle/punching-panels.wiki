@@ -11,6 +11,7 @@
 |[The Five [Short Edit]](https://cw7.sakura.ne.jp/danoni/2022/0339P_TheFive.html)|Cranky|Basic, Advanced|
 |[こみちをかけぬけて](https://cw7.sakura.ne.jp/danoni/2022/0340P_Komichi.html)|みそか|Basic|
 |[Over the frail dream](https://cw7.sakura.ne.jp/danoni/2022/0076P_OverTheFrailDream.html)|Phantasma|Basic, Advanced|
+|[Chance Time!!](https://cw7.sakura.ne.jp/danoni/2022/0341P_ChanceTime.html)|287|Basic, Advanced|
 
 ### Tarwil / 罠風製作所
 - [サイト](https://tarwil1503.github.io/index.html)
