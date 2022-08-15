@@ -26,10 +26,6 @@
     <!--// 文字コードの指定 //-->
     <meta charset="utf-8">
 
-    <!--// Javascript, CSSの利用定義 //-->
-    <meta http-equiv="Content-Script-Type" content="text/javascript">
-    <meta http-equiv="Content-Style-Type" content="text/css">
-
     <!--// Punching◇Panelsで使用するJavascriptファイル。下記は必須。 //-->
     <script src="../js/danoni_main.js"></script>
 
