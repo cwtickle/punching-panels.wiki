@@ -30,9 +30,8 @@
     <meta http-equiv="Content-Script-Type" content="text/javascript">
     <meta http-equiv="Content-Style-Type" content="text/css">
 
-    <!--// Punching◇Panelsで使用するJavascript, CSSファイル。このページ用の別CSSファイル等も指定できる。下記は必須。 //-->
+    <!--// Punching◇Panelsで使用するJavascriptファイル。下記は必須。 //-->
     <script src="../js/danoni_main.js"></script>
-    <link rel="stylesheet" type="text/css" href="../css/danoni_main.css">
 
   </head>
   <body>
