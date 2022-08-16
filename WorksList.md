@@ -1,6 +1,10 @@
 # Works / 暫定作品リスト
 - 公開されている作品の一覧です。
 - 現状作品がTwitterに散らばっているため、暫定でまとめているものです。
+- 最新の情報は [Punching◇Panels難易度表](https://suzme.github.io/punpane/) をご覧ください。
+
+<details>
+<summary>暫定作品リスト（展開して開く）</summary>
 
 ### ティックル / Cross Walker
 - [サイト](https://cw7.sakura.ne.jp/) / [作品一覧](https://cw7.sakura.ne.jp/lst/ds0002/?keys=18p)
@@ -48,3 +52,4 @@
 |[ときめきセンチメンタル](http://pw25.g2.xrea.com/tkmk/)|Caro kissa|Normal, Hard, Very Hard|
 |[甘夏](http://pw25.g2.xrea.com/amn/)|TAM|Normal, Hard, Very Hard|
 
+</details>
