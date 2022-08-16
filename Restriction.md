@@ -6,7 +6,7 @@
 - 現状、フリーズアローは使用できません。
 
 ## 設定（オプション）における制限
-- Motion, Reverse, Appearanceは使用できません。
+- Motion, Reverse, Appearance 及び DisplayオプションのArrowEffect は使用できません。
 
 ## 譜面エフェクトにおける制限
 - :heavy_check_mark: 制限なし / :warning: 一部制限あり / :x: 使用不可
