@@ -105,7 +105,13 @@
 |customjs=pstyle.js|
 ```
 
-## エディター定義
+## 譜面の作り方
+現在はパンパネエディタが便利です。
+
+- [Pun◇Pane Editor (18 Panel)](https://suzme.github.io/punpane-editor/)
+- [Pun◇Pane Editor (36 Panel)](https://suzme.github.io/punpane-editor/?key=36p)
+
+## (参考) エディター定義
 ### Dancing☆Onigiri エディター(CW Edition 対応)
 - [こちらのページ](https://github.com/superkuppabros/danoni-editor/wiki/%E9%9D%9E%E6%A8%99%E6%BA%96%E3%82%AD%E3%83%BC%E3%81%AE%E3%82%A8%E3%83%87%E3%82%A3%E3%82%BF%E5%AE%9A%E7%BE%A9%E3%81%BE%E3%81%A8%E3%82%81#18pkeypunchingpanels)をご覧ください。
 
